@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hey there!
 
-<!--
-**yogeshmn2005-ai/yogeshmn2005-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **BCA Student** | 🚀 **Aspiring Developer** | 🌱 **Learning & Building Everyday**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 About Me
+- 💡 Passionate about technology and clean code  
+- 🧠 Exploring **HTML**, **CSS**, **JavaScript**, and **Python**  
+- ⚙️ Enjoy turning creative ideas into functional projects  
+- 🕹️ Always curious, always coding  
+
+---
+
+## 🛠️ Tech Stack
+**Frontend:** HTML | CSS | JavaScript  
+**Backend:** Python  
+**Tools:** Git | GitHub | VS Code  
+
+
+---
+
+⭐ *"Dream in code. Build with passion."*
